@@ -1,0 +1,20 @@
+{
+    "name": "contai",
+    "interface": {
+        "displayName": "Contai"
+    },
+    "plugins": [
+        {
+            "name": "contai",
+            "source": {
+                "source": "local",
+                "path": "./plugins/contai"
+            },
+            "policy": {
+                "installation": "AVAILABLE",
+                "authentication": "ON_INSTALL"
+            },
+            "category": "Productivity"
+        }
+    ]
+}

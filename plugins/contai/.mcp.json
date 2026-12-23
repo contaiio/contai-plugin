@@ -1,0 +1,8 @@
+{
+    "mcpServers": {
+        "contai": {
+            "type": "http",
+            "url": "https://contai.io/mcp/contai"
+        }
+    }
+}

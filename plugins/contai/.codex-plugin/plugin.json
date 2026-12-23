@@ -1,0 +1,54 @@
+{
+    "name": "contai",
+    "version": "1.0.0",
+    "description": "Plan, write, schedule and publish social posts, videos and SEO articles from your Contai workspace, using your connected social accounts and websites.",
+    "author": {
+        "name": "Contai",
+        "url": "https://contai.io"
+    },
+    "homepage": "https://contai.io",
+    "keywords": [
+        "social media",
+        "scheduling",
+        "publishing",
+        "content",
+        "seo",
+        "facebook",
+        "instagram",
+        "pinterest",
+        "youtube",
+        "tiktok",
+        "linkedin",
+        "wordpress",
+        "analytics"
+    ],
+    "mcpServers": "./.mcp.json",
+    "interface": {
+        "displayName": "Contai",
+        "shortDescription": "Plan and publish your content",
+        "longDescription": "Contai connects ChatGPT to your Contai content workspace. Ask ChatGPT to plan, write, schedule and publish content across the social accounts and websites you have already connected in Contai.\n\nWhat you can do:\n- Draft social posts and SEO articles, and review them before anything is published.\n- Publish now or schedule to Facebook, Instagram, LinkedIn, Pinterest, YouTube, TikTok and WordPress, using your saved posting times and templates.\n- Upload a finished video and schedule it at your next free slot.\n- See your publication calendar, and edit or cancel scheduled posts and videos.\n- Read analytics for your connected pages and channels.\n- Research content ideas with Pinterest keywords and Facebook page analysis.\n- Read and reply to comments on your Facebook pages.\n\nWho it is for: creators, bloggers and marketing teams who already manage their content in Contai.\n\nHow it works: ChatGPT acts only as the Contai user who approved the connection, within that account's existing access, team role and connected accounts. Actions that publish, reply, overwrite or delete are marked so ChatGPT asks before running them.\n\nLimitations: a Contai account with at least one connected social account or website is required. Features available in ChatGPT match those already included in your Contai account. Publishing depends on each platform's permissions and limits.",
+        "developerName": "Contai",
+        "category": "Productivity",
+        "capabilities": [
+            "Draft social posts and SEO articles in your Contai workspace",
+            "Publish or schedule posts to your connected social accounts and WordPress sites",
+            "Upload videos and schedule them at your next free posting slot",
+            "View, edit or cancel scheduled posts and videos",
+            "Read analytics for your connected pages and channels",
+            "Research Pinterest keywords and analyze Facebook pages",
+            "Read and reply to comments on your Facebook pages"
+        ],
+        "websiteURL": "https://contai.io",
+        "supportURL": "https://contai.io/contact",
+        "privacyPolicyURL": "https://contai.io/privacy-policy",
+        "termsOfServiceURL": "https://contai.io/terms",
+        "defaultPrompt": [
+            "Show my connected social accounts in Contai",
+            "Draft a Facebook post for my page and schedule it for tomorrow morning",
+            "What is on my publication calendar next week?"
+        ],
+        "brandColor": "#FF7A00",
+        "composerIcon": "./assets/composer-icon.jpg",
+        "logo": "./assets/logo.jpg"
+    }
+}
