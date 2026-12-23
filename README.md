@@ -5,7 +5,7 @@ Plan, write, schedule and publish your content from Codex with your [Contai](htt
 ## Install
 
 ```bash
-codex plugin marketplace add https://bitbucket.org/MabsGame/contai-plugin.git
+codex plugin marketplace add https://github.com/contaiio/contai-plugin.git
 codex plugin add contai@contai
 codex mcp login contai
 ```
